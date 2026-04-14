@@ -1,0 +1,50 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 255 255 255;
+    --foreground: 15 17 21;
+    --muted: 244 245 247;
+    --muted-foreground: 100 105 116;
+    --border: 228 230 235;
+    --accent: 99 102 241;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --background: 11 13 17;
+      --foreground: 237 238 241;
+      --muted: 23 26 32;
+      --muted-foreground: 148 153 164;
+      --border: 36 40 48;
+      --accent: 129 140 248;
+    }
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "ss01", "ss02", "cv01", "cv11";
+  }
+
+  ::selection {
+    background: rgb(var(--accent) / 0.2);
+    color: rgb(var(--foreground));
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

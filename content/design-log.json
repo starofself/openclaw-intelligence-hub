@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1",
+  "items": [
+    {
+      "id": "dsn-vercel",
+      "name": "Vercel",
+      "url": "https://vercel.com",
+      "lessons": "타이포그래피와 넓은 여백만으로도 제품의 '단단함'을 전달할 수 있다. 색상은 보조적으로만 사용.",
+      "apply_points": "섹션 간 여백을 과감하게 늘리고, 색상은 카테고리 배지에만 제한적으로 허용한다."
+    },
+    {
+      "id": "dsn-linear",
+      "name": "Linear",
+      "url": "https://linear.app",
+      "lessons": "카드 간격과 정렬이 곧 정보 위계. 한 줄 요약을 카드 상단에 배치해 스캔 속도를 높인다.",
+      "apply_points": "오늘의 핵심 카드에 why_it_matters를 분리 표기해 '왜 읽어야 하는가'를 3초 안에 전달."
+    },
+    {
+      "id": "dsn-anthropic",
+      "name": "Anthropic",
+      "url": "https://www.anthropic.com",
+      "lessons": "긴 콘텐츠를 카드 중심으로 재구성하면 '다시 읽고 싶은' 느낌이 생긴다. 애니메이션 최소화가 오히려 집중도를 올린다.",
+      "apply_points": "스크롤 애니메이션은 완전 배제. 대신 섹션 헤딩에 3px 좌측 악센트만 적용해 구조감을 남긴다."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1",
+  "items": [
+    {
+      "id": "feat-2026-04-14-01",
+      "title": "Claude Opus 4.6가 바꾼 에이전트 설계 기본값",
+      "summary": "긴 컨텍스트와 체계적 도구 사용이 결합되면서, 기존 단일-프롬프트 중심 설계에서 '플랜 → 실행 → 검증' 3단 구조가 기본이 되었다.",
+      "why_it_matters": "OpenClaw 워크플로우의 핸드오프 구조를 다시 점검할 시점. 마스터클로의 역할을 '지시자'에서 '검증자'로 이동시키는 근거가 된다.",
+      "category": "ai",
+      "source_link": "https://www.anthropic.com/news",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "feat-2026-04-14-02",
+      "title": "코스피, 반도체 주도 반등에도 외국인 이탈 지속",
+      "summary": "지수는 1.8% 상승했지만 외국인은 이틀째 순매도. 반도체 ETF 유입은 유지되는 반면 금융·화학 섹터에서 자금 이탈이 관찰된다.",
+      "why_it_matters": "지수 상승을 '전반 강세'로 해석하면 위험하다. 인사이트클로가 오늘 경고한 '섹터 양극화 신호'와 정확히 맞물린다.",
+      "category": "market",
+      "source_link": "https://finance.naver.com",
+      "date": "2026-04-14"
+    },
+    {
+      "id": "feat-2026-04-14-03",
+      "title": "OpenClaw 메모리 아카이브 구조를 'type-first'로 재정렬",
+      "summary": "user / feedback / project / reference 4분류가 실제 재활용률이 가장 높았다. 일자별 로그에서 타입 우선 구조로 전환 중.",
+      "why_it_matters": "기억 시스템을 계속 키우기만 하면 오히려 검색이 느려진다. MVP 단계에서 구조를 고정해 자동화가 붙기 좋은 상태를 만드는 것이 핵심.",
+      "category": "ops",
+      "date": "2026-04-14"
+    }
+  ]
+}
